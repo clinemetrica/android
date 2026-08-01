@@ -1,0 +1,9 @@
+This app uses the ACTIVITY_RECOGNITION permission to access the participant's steps count data. The participant's step count data is synced from their Android device and displayed in the app. 
+
+This app allows users registered in MissionVaV health and wellness challenges to sync their steps and / or interact with the MissionVaV platform.
+
+The one time welcome screen provides users with an explanation of the app functionality.
+
+This app uses the READ_STEPS permission to access the participant's steps count data. The participant's step count data is synced from their Android device and displayed in the app. 
+
+The participant steps data contributes to the participants activity score,  performance graphs, and statistics such as "best day" and "average per day", which are displayed on the platform.  

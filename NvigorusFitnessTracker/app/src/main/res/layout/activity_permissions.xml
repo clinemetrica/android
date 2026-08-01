@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#f7f7f7"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/activity_vertical_margin"
+        tools:context=".PromptMakeDefaultDeviceActivity">
+
+
+        <TextView
+            android:id="@+id/activity_permissions_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_centerInParent="true"
+            android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+            android:gravity="bottom|center_horizontal"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:text="@string/HEALTH_CONNECT_TITLE"
+            android:textColor="#000"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:background="#4899fe"
+            />
+
+
+    <TextView
+        android:id="@+id/activity_permissions_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/activity_permissions_title"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="101dp"
+        android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:text="@string/PROMPT_HEALTH_CONNECT_PERMISSIONS_HEADING"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        />
+
+
+    <TextView
+        android:id="@+id/activity_permissions_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/activity_permissions_heading"
+        android:layout_marginTop="30dp"
+        android:background="@android:color/transparent"
+        android:gravity="center_horizontal"
+        android:paddingTop="@dimen/activity_horizontal_margin"
+        android:paddingBottom="@dimen/activity_horizontal_margin"
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:text="@string/HEALTH_CONNECT_PERMISSIONS_TEXT"
+        android:textAppearance="@style/BasicEditTextStyle"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeMaxTextSize="16sp"
+        android:autoSizeStepGranularity="2sp"
+        android:minLines="8"
+        android:maxLines ="30"
+        />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/activity_permissions_allow"
+        style="@style/promptButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/activity_permissions_text"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:text="@string/PROMPT_HEALTH_CONNECT_CONTINUE"
+
+        android:textAllCaps="false"
+        android:textColor="#263238"
+        android:maxWidth="320dp"
+        android:textSize="20sp" />
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/activity_permissions_deny"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:width="50dp"
+        android:height="38dp"
+        android:background="@color/promptButtonBlue"
+        android:bottom="8dp"
+        android:contentDescription="@string/HEALTH_CONNECT_BACK"
+        android:gravity="center"
+        android:left="15dp"
+        android:maxWidth="100dp"
+        android:right="0dp"
+        android:src="@drawable/ic_chevron_left_black"
+        android:top="10dp" />
+
+    <TextView
+        android:id="@+id/activity_permissions_edit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/activity_permissions_allow"
+        android:layout_marginTop="50dp"
+        android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:text="@string/PROMPT_HEALTH_CONNECT_CAN_EDIT"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+
+</RelativeLayout>
+

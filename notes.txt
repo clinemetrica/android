@@ -1,0 +1,21 @@
+localhost url is: 
+http://10.0.2.2
+swimmeet
+
+gradle hanging and freezing the pc
+- in an attempt to fix this in file setting build execution deplpyment i checked offline work
+i added these lines to gradle properties
+org.gradle.daemon=true
+org.gradle.parallel=true
+
+release files
+C:\Users\Emil\AndroidStudioProjects\NvigorusFitnessTracker\app\
+
+keystore sha1 fingerprint 
+
+keytool -exportcert -keystore "C:/Users/Emil/AndroidKeyStoreSafe/clinemetrica_keys.jks" -list -v
+
+C:/Users/Emil/AndroidKeyStoreSafe/clinemetrica_keys.jks
+
+com.clinemetrica.track.missionvav
+1A:88:E4:F7:71:C7:E7:47:09:CC:C4:32:1E:22:46:4D:2B:09:F5:4C

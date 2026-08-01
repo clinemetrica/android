@@ -1,0 +1,3 @@
+C:\Users\Emil\AppData\Local\Android\Sdk\emulator>emulator -list-avds
+emulator -list-avds   # get available AVD names
+emulator @<avd-name>  # try to start emulator

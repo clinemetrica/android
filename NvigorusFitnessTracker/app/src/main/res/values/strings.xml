@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="WEBVIEW_SYNCED">synced</string>
+    <string name="LOGIN_BUTTON">Sign In</string>
+    <string name="LOGIN_USER_NAME_OR_PASSWORD">User Name or Email</string>
+    <string name="LOGIN_PASSWORD">Password</string>
+    <string name="LOGIN_ERROR">username or password is incorrect</string>
+    <string name="NO_INTERNET_CONNECTION">No Internet Connection</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_TITLE">Your Activity Tracker</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_PROMPT">Would you like to enable this Android as your Activity Tracker?</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_NOTE">You can edit your Activity Tracker preference from the Settings page.</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_NO">No</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_YES">Yes</string>
+    <string name="SETTINGS_TITLE">Settings</string>
+    <string name="SETTINGS_TRACKER">Your Activity Tracker</string>
+    <string name="SETTINGS_LANGUAGE">Language</string>
+    <string name="SETTINGS_SIGN_OUT">Sign Out</string>
+    <string name="SETTINGS_SIGN_ENGLISH">English</string>
+    <string name="SETTINGS_SIGN_FRENCH">French</string>
+    <string name="SETTINGS_DONE">Done</string>
+    <string name="EMPTY">.</string>
+    <string name="SPLASH_PROMPT">Do you want to sync with your Android phone now?</string>
+    <string name="SPLASH_NOTE">(You can also skip and decide later)</string>
+    <string name="SPLASH_YES">Yes</string>
+    <string name="SPLASH_NO">Skip</string>
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS">If you have an Android with Health Connect, you can also authorize this app to sync with your Android phone. This will allow the app to access the daily steps that your phone is already tracking and upload them directly to your account </string>
+    <string name="OK">Okay</string>string>
+
+
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS_TITLE">Allow access to Physical Activity?</string>string>
+    <string name="YES">Yes</string>string>
+    <string name="NO">No</string>string>
+    <string name="PRIVACY_POLICY">Privacy Policy</string>string>
+    <string name="button_give_permissions">Give permissions to Health Connect</string>
+
+
+
+    <string name="HEALTH_CONNECT_SETTINGS_ALLOW">Allow</string>
+    <string name="HEALTH_CONNECT_SETTINGS_DENY">Don\'t Allow</string>
+
+    <string name="HEALTH_CONNECT_TITLE">Health Connect</string>
+    <string name="PROMPT_HEALTH_CONNECT_PERMISSIONS_HEADING">Share data between your favorite apps</string>
+    <string name="PROMPT_HEALTH_CONNECT_CONTINUE">Continue</string>
+
+    <string name="PROMPT_HEALTH_CONNECT_CAN_EDIT">You can edit Health Connect permissions from the Settings page.</string>
+
+    <string name="HEALTH_CONNECT_SETTINGS_PERMISSION_REQUIRED">Permission Required</string>
+    <string name="HEALTH_CONNECT_SETTINGS_OPEN">Open Health Connect Settings</string>
+    <string name="HEALTH_CONNECT_PRIVACY_POLICY_TEXT">Our app utilizes Google\'s Health Connect platform to access and aggregate steps data from your device, only with your explicit consent. \n\nYou can manage which data types the app can access through your device\'s Health Connect settings. \n\nUnder no circumstances do we share or sell any of your personal Health Connect data with any third party, without your prior consent. \n\nWe use this information solely to provide you with personalized insights, track your progress, and enhance your experience within our app, strictly adhering to the Health Connect privacy guidelines.</string>
+    <string name="HEALTH_CONNECT_PRIVACY_POLICY">Privacy Policy</string>
+    <string name="HEALTH_CONNECT_BACK">Back</string>
+
+</resources>

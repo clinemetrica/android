@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="WEBVIEW_SYNCED">succès</string>
+    <string name="LOGIN_BUTTON">Se connecter</string>
+    <string name="LOGIN_USER_NAME_OR_PASSWORD">Nom d\'utilisateur ou email</string>
+    <string name="LOGIN_PASSWORD">Mot de passe</string>
+    <string name="LOGIN_ERROR">Nom d\'utilisateur ou le mot de passe est incorrect</string>
+    <string name="NO_INTERNET_CONNECTION">Pas de connexion Internet</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_TITLE">Votre moniteur d’activité</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_PROMPT">Voulez-vous que cet Android soit votre moniteur d’activité?</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_NOTE">Vous pouvez modifier ce choix en tout temps dans vos réglages.</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_NO">Non</string>
+    <string name="ACTIVITY_TRACKER_AUTHORIZE_YES">Oui</string>
+    <string name="SETTINGS_TITLE">Réglages</string>
+    <string name="SETTINGS_TRACKER">Votre moniteur d’activité</string>
+    <string name="SETTINGS_LANGUAGE">Langue</string>
+    <string name="SETTINGS_SIGN_OUT">Déconnexion</string>
+    <string name="SETTINGS_SIGN_ENGLISH">Anglais</string>
+    <string name="SETTINGS_SIGN_FRENCH">Français</string>
+    <string name="SETTINGS_DONE">Terminé</string>
+    <string name="EMPTY">.</string>
+
+    <string name="SPLASH_PROMPT">Désirez-vous synchroniser votre Android phone maintenant?</string>
+    <string name="SPLASH_NOTE">(Vous pouvez ignorer cette étape et y revenir plus tard)</string>
+    <string name="SPLASH_YES">Synchroniser</string>
+    <string name="SPLASH_NO">Plus tard</string>
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS">Permettez à cette application d\'accéder aux pas quotidiens que votre téléphone enregistre déjà et de les télécharger directement sur votre compte.</string>
+    <string name="OK">D\'accord</string>
+
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS_TITLE">Permettre l\'accès à l\'activité physique?</string>string>
+    <string name="YES">Oui</string>string>
+    <string name="NO">Non</string>string>
+
+    <string name="PRIVACY_POLICY">Politique de confidentialité</string>string>
+
+    <string name="button_give_permissions">Donner des autorisations à Health Connect</string>
+
+
+    <string name="HEALTH_CONNECT_SETTINGS_ALLOW">Permettre</string>
+    <string name="HEALTH_CONNECT_SETTINGS_DENY">Ne pas permettre</string>
+
+    <string name="HEALTH_CONNECT_TITLE">Health Connect</string>
+    <string name="PROMPT_HEALTH_CONNECT_PERMISSIONS_HEADING">Partager des données entre vos applications préférées</string>
+    <string name="PROMPT_HEALTH_CONNECT_CONTINUE">Continuer</string>
+
+    <string name="PROMPT_HEALTH_CONNECT_CAN_EDIT">Vous pouvez modifier les autorisations de Health Connect à partir de la page Paramètres.</string>
+
+    <string name="HEALTH_CONNECT_SETTINGS_PERMISSION_REQUIRED">Autorisation requise</string>
+    <string name="HEALTH_CONNECT_SETTINGS_OPEN">Ouvrir les paramètres de Health Connect</string>
+    <string name="HEALTH_CONNECT_PRIVACY_POLICY_TEXT">Notre application utilise la plateforme Health Connect de Google pour accéder aux données relatives aux étapes de votre appareil et les regrouper, uniquement avec votre consentement explicite. \n\nVous pouvez gérer les types de données auxquels l\'application peut accéder via les paramètres Health Connect de votre appareil. \n\nEn aucun cas nous ne partageons ni ne vendons vos données personnelles Health Connect à des tiers sans votre consentement préalable. \n\nNous utilisons ces informations uniquement pour vous fournir des informations personnalisées, suivre vos progrès et améliorer votre expérience dans notre application, en respectant strictement les directives de confidentialité de Health Connect.</string>
+    <string name="HEALTH_CONNECT_PRIVACY_POLICY">Politique de confidentialité</string>
+    <string name="HEALTH_CONNECT_BACK">Retour</string>
+
+</resources>

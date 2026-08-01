@@ -1,0 +1,91 @@
+package com.clinemetrica.track
+
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.util.Log
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContract
+import androidx.health.connect.client.HealthConnectClient
+import androidx.health.connect.client.PermissionController
+import androidx.health.connect.client.permission.HealthPermission
+import androidx.health.connect.client.records.StepsRecord
+
+class HealthConnectManager (val context: Context){
+    private val healthConnectClient by lazy { HealthConnectClient.getOrCreate(context) }
+
+    val permissions = setOf(
+            HealthPermission.getReadPermission(StepsRecord::class)
+    )
+
+
+    init {
+        checkAvailability()
+    }
+//private
+      fun checkAvailability() {
+       // if (HealthConnectClient.isProviderAvailable(context)) {
+        if (isProviderAvailable()) {
+            // Health Connect is available and installed.
+            val healthConnectClient = HealthConnectClient.getOrCreate(context)
+        } else {
+            Toast.makeText(
+                    context, "Health Connect is not available", Toast.LENGTH_SHORT
+            ).show()
+            val uri = Uri.parse("market://details?id=com.google.android.apps.healthdata")
+            val gpIntent = Intent(Intent.ACTION_VIEW, uri)
+            context.startActivity(gpIntent)
+        }
+    }
+
+
+
+    suspend fun hasAllPermissions(permissions: Set<String>): Boolean {
+        return healthConnectClient.permissionController.getGrantedPermissions().containsAll(permissions)
+    }
+
+    fun requestPermissionsActivityContract(): ActivityResultContract<Set<String>, Set<String>> {
+        return PermissionController.createRequestPermissionResultContract()
+    }
+
+
+
+
+
+
+    fun isProviderAvailable() : Boolean{
+        val providerPackageName = "com.google.android.apps.healthdata";
+        //val providerPackageName = "com.clinemetrica.track";
+
+        val availabilityStatus = HealthConnectClient.getSdkStatus(context, providerPackageName)
+        if (availabilityStatus == HealthConnectClient.SDK_UNAVAILABLE) {
+            return false; // early return as there is no viable integration
+        }
+        if (availabilityStatus == HealthConnectClient.SDK_UNAVAILABLE_PROVIDER_UPDATE_REQUIRED) {
+            // Optionally redirect to package installer to find a provider, for example:
+            val uriString = "market://details?id=$providerPackageName&url=healthconnect%3A%2F%2Fonboarding"
+            context.startActivity(
+                    Intent(Intent.ACTION_VIEW).apply {
+                        setPackage("com.android.vending")
+                        data = Uri.parse(uriString)
+                        putExtra("overlay", true)
+                        putExtra("callerId", context.packageName)
+                    }
+            )
+
+            return false;
+        }
+
+        return true;
+        //val healthConnectClient = HealthConnectClient.getOrCreate(context)
+        // Issue operations with healthConnectClient
+    }
+
+
+}
+/*
+https://github.com/android/android-health-connect-codelab
+
+ https://developer.android.com/codelabs/health-connect#2
+https://stackoverflow.com/questions/61564793/how-to-call-kotlin-class-from-java-class
+*/

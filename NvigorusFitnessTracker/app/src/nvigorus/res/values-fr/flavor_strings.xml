@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="app_name">nVIGORus</string>
+    <string name="HEALTH_ACCESS_INFO">En autorisant la synchronisation de cette application avec votre Android, les pas relevés quotidiennement par votre  Android seront téléchargés automatiquement à votre compte nVIGORus.</string>
+    <string name="SPLASH_HEADING">Bienvenue sur nVIGORus!</string>
+    <string name="SPLASH_INFO1">Cette application mobile vous donne accès à votre compte nVIGORus partout et en tout temps afin de faire le suivi de vos saines habitudes de vie!</string>
+    <string name="SPLASH_INFO2">Si vous avez un téléphone Android avec Health Connect, vous pouvez également autoriser cette application à se synchroniser avec votre téléphone Android. Cela permettra à l\'application d\'accéder aux pas quotidiens que votre téléphone enregistre déjà et de les télécharger directement sur votre compte nVIGORus.</string>
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS">Permettez à cette application d\'accéder aux pas quotidiens que votre téléphone enregistre déjà et de les télécharger directement sur votre compte nVIGORus.</string>
+    <string name="HEALTH_CONNECT_PERMISSIONS_TEXT">Lorsque vous connectez nVIGORUS à Health Connect, vous permettez à l\'application nVIGORUS de lire les pas quotidiens que votre téléphone Android suit déjà. Vos pas quotidiens peuvent alors être téléchargés directement sur votre compte nVIGORUS.</string>
+</resources>

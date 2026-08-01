@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="app_name">MissionVAV</string>
+    <string name="HEALTH_ACCESS_INFO">By authorizing this app to sync with your Android phone, the daily steps that your Android is already tracking will be uploaded directly to your MissionVAV account.</string>
+
+    <string name="SPLASH_HEADING">Welcome to MissionVAV!</string>
+    <string name="SPLASH_INFO1">This mobile app works with your online MissionVAV account so that you can track your healthy lifestyle - anytime, anywhere!</string>
+    <string name="SPLASH_INFO2">If you have an Android phone with Health Connect, you can also authorize this app to sync with your Android phone. This will allow the app to access the daily steps that your phone is already tracking and upload them directly to your MissionVAV account.</string>
+    <string name="PERMISSIONS_ACTIVITY_RECOGNITION_ACCESS">Allow this app to access the daily steps that your phone is already tracking and upload them directly to your MissionVAV account.</string>
+    <string name="HEALTH_CONNECT_PERMISSIONS_TEXT">When you connect MissionVAV to Health Connect, you allow the MissionVAV app to read the daily steps that your Android phone is already tracking. Your daily steps can then be uploaded directly to your MissionVAV account.</string>
+</resources>

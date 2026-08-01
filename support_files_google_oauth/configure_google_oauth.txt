@@ -1,0 +1,19 @@
+log into gmail
+usernamne:  myhealthcheckup
+
+access: 
+https://console.developers.google.com
+
+
+- create oauth welcome screens for each app
+- create oauth credentials for each app using the same keystore
+
+
+keystores for shq1 fingerprint:
+-alias androiddebugkey -keystore "C:/Users/Emil/AndroidKeyStoreSafe/clinemetrica_keys.jks"
+
+keytool -list -v -alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore
+- password is android
+
+
+

@@ -1,0 +1,118 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+
+android {
+    buildFeatures {
+        buildConfig = true
+    }
+
+    buildscript {
+        ext.java_version = JavaVersion.VERSION_1_8
+    }
+
+    signingConfigs {
+        release {
+            def propsFile = file('C:/Users/Emil/AndroidStudioProjects/keystore.properties')
+            if (propsFile.exists()) {
+                def props = new Properties()
+                props.load(new FileInputStream(propsFile))
+                storeFile = file(props['ANDROID_KEY_PATH'])
+                storePassword = props['ANDROID_STORE_PASSWORD']
+                keyAlias = props['ANDROID_KEY_ALIAS']
+                keyPassword = props['ANDROID_KEY_PASSWORD']
+            }
+        }
+    }
+    compileSdk 34
+
+
+    // minSdkVersion <= targetSdkVersion <= compileSdkVersion
+    defaultConfig {
+        applicationId "com.clinemetrica.track"
+        minSdkVersion 29
+        targetSdkVersion 35
+        versionCode 27
+        versionName "27.0"
+        buildConfigField "String", "APP_URL", "\"https://nvigorus.com\""
+        buildConfigField "String", "APP_DOMAIN", "\"nvigorus\""
+    }
+
+    buildTypes {
+        debug{
+            debuggable true
+            versionNameSuffix = '-debug'
+            //buildConfigField "String", "APP_URL", "\"http://10.0.2.2\""
+        }
+
+        release {
+            debuggable false
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            multiDexEnabled = false
+            versionNameSuffix = '-release'
+            zipAlignEnabled = true
+            signingConfig signingConfigs.release
+        }
+    }
+
+    flavorDimensions = ["server"]
+    productFlavors {
+        nvigorus {
+            dimension "server"
+            applicationIdSuffix ".nvigorus"
+            buildConfigField "String", "APP_URL", "\"https://nvigorus.com\""
+            buildConfigField "String", "APP_DOMAIN", "\"nvigorus\""
+        }
+        myhealthcheckup {
+            dimension "server"
+            applicationIdSuffix ".myhealthcheckup"
+            buildConfigField "String", "APP_URL", "\"https://myhealthcheckup.com\""
+            buildConfigField "String", "APP_DOMAIN", "\"myhealthcheckup\""
+        }
+        missionvav {
+            dimension "server"
+            applicationIdSuffix ".missionvav"
+            buildConfigField "String", "APP_URL", "\"https://missionvav.com\""
+            buildConfigField "String", "APP_DOMAIN", "\"missionvav\""
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility 17
+        targetCompatibility 17
+        kotlinOptions { jvmTarget = "17" }
+    }
+
+
+    bundle {
+        language {
+            // Specifies that the app bundle should not support
+            // configuration APKs for language resources. These
+            // resources are instead packaged with each base and
+            // dynamic feature APK.
+            enableSplit = false
+        }
+    }
+    namespace 'com.clinemetrica.track'
+
+}
+dependencies {
+    implementation "androidx.health.connect:connect-client:1.1.0-alpha02"
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7'
+    implementation 'androidx.work:work-runtime:2.8.1'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'com.google.code.gson:gson:2.10.1'
+    implementation 'com.google.guava:guava:31.1-android'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-javafx:1.7.1'
+
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    configurations.implementation {
+        exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk8'
+    }
+}
+
+
+// ctl alt s compiler gradle
+

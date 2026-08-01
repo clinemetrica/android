@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f7f7f7"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    tools:context=".PermissionsRationaleActivity"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+    <TextView
+        android:id="@+id/privacy_policy_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerInParent="true"
+        android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+        android:background="#4899fe"
+        android:gravity="bottom|center_horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:text="@string/HEALTH_CONNECT_TITLE"
+        android:textColor="#000"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        />
+
+        <TextView
+            android:id="@+id/privacy_policy_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/privacy_policy_title"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="75dp"
+            android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+            android:background="@android:color/transparent"
+            android:gravity="start"
+            android:layout_centerInParent="false"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:text="@string/HEALTH_CONNECT_PRIVACY_POLICY"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            />
+
+
+        <TextView
+            android:id="@+id/privacy_policy_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/privacy_policy_heading"
+            android:layout_marginTop="9dp"
+            android:autoSizeMaxTextSize="16sp"
+            android:autoSizeMinTextSize="12sp"
+            android:autoSizeStepGranularity="2sp"
+            android:autoSizeTextType="uniform"
+            android:background="@android:color/transparent"
+            android:gravity="start"
+            android:paddingLeft="@dimen/activity_horizontal_margin"
+            android:paddingTop="@dimen/activity_horizontal_margin"
+            android:paddingRight="@dimen/activity_horizontal_margin"
+            android:paddingBottom="@dimen/activity_horizontal_margin"
+            android:text="@string/HEALTH_CONNECT_PRIVACY_POLICY_TEXT"
+            android:textAppearance="@style/BasicEditTextStyle"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/privacy_policy_back"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:width="50dp"
+        android:height="38dp"
+        android:background="@color/promptButtonBlue"
+        android:bottom="8dp"
+        android:contentDescription="@string/HEALTH_CONNECT_BACK"
+        android:gravity="center"
+        android:left="15dp"
+        android:maxWidth="100dp"
+        android:right="0dp"
+        android:src="@drawable/ic_chevron_left_black"
+        android:top="10dp"
+        />
+
+
+</RelativeLayout>
+
+    </ScrollView>

@@ -1,0 +1,62 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainBackground"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/EMPTY"
+        android:maxHeight="0dp"
+        android:scaleType="fitCenter"
+        android:src="@mipmap/ic_launcher_foreground" />
+
+    <TextView
+        android:id="@+id/noConnection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/navigationRefreshBar"
+        android:layout_marginBottom="50dp"
+        android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+        android:background="@color/lightGray"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:text="@string/NO_INTERNET_CONNECTION"
+        android:textColor="@color/white"
+        android:visibility="invisible"
+        android:textSize="24sp" />
+
+
+    <TextView
+        android:id="@+id/navigationRefreshBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:autoSizeMaxTextSize="@dimen/activity_horizontal_margin"
+        android:background="@color/blackButtonBar"
+        android:paddingTop="@dimen/activity_horizontal_margin"
+        android:visibility="visible"
+        android:paddingBottom="@dimen/activity_horizontal_margin" />
+
+    <Button
+        android:id="@+id/navigationRefreshButton"
+        android:layout_alignEnd="@+id/navigationRefreshBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="25dp"
+        android:background="@android:color/transparent"
+        android:gravity="end"
+        android:visibility="visible"
+        android:drawableEnd="@drawable/ic_refresh_arrow_white_24dp" />
+
+
+</RelativeLayout>
+

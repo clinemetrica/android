@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="blueButtonBackgroundColor">#006697</color>
+    <color name="blueButtonTextColor">#ffffff</color>
+
+
+    <color name="errorColor">#C62828</color>
+
+    <color name="tabBarGray">#404040</color>
+
+    <color name="white">#fff</color>
+
+    <color name="promptButtonBlue">#4899fe</color>
+    <color name="lightGray">#999999</color>
+    <color name="blackButtonBar">#1d1d1d</color>
+    <color name="mainBackground">#a9a9a9</color>
+    <color name="toastBackground">#80000000</color>
+
+</resources>
